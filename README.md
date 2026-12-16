@@ -177,6 +177,6 @@ Các tình huống kiểm thử chính:
 
 ⸻
 
-Repository: [Link GitHub nhóm]
+Repository: [https://github.com/chauanh07tq-design/lap-trinh-web-prj]
 
 Học phần: Lập trình Web
