@@ -14,11 +14,11 @@
 
     <h2>2. Danh sách thành viên</h2>
     <ul>
-        <li>Thành viên 1: ...</li>
-        <li>Thành viên 2: ...</li>
-        <li>Thành viên 3: ...</li>
-        <li>Thành viên 4: ...</li>
-        <li>Thành viên 5: ...</li>
+        <li>Thành viên 1: Nguyễn Hoàng Châu Anh</li>
+        <li>Thành viên 2: Nguyễn Đình Đức</li>
+        <li>Thành viên 3: Nguyễn Phương Mai</li>
+        <li>Thành viên 4: Lê Thị Thanh Huyền</li>
+        <li>Thành viên 5: Nguyễn Nam Phong</li>
     </ul>
 
     <h2>3. Giới thiệu đề tài</h2>
